@@ -4,6 +4,11 @@ RNNs, CNNs, attention, Transformers and Vision Transformers, built by hand in pl
 
 I wrote these while studying how sequence models handle memory (RNN state vs attention's KV cache). Building each piece and checking its gradients numerically was the fastest way to understand it.
 
+<p align="center">
+  <img src="docs/spiral-decision-boundary.png" alt="A linear classifier reaches 54% on the 3-class spiral; the hand-written NumPy MLP reaches 99%" width="760">
+</p>
+<p align="center"><sub>P1: a linear classifier vs the MLP trained with hand-written backprop. Regenerate with <code>python docs/make_figure.py</code>.</sub></p>
+
 ## Capstone projects: [`capstone/`](capstone/)
 
 Each project is a small model with a hand-written backward pass.
